@@ -1,0 +1,17 @@
+[general]
+name=FG Orthophoto Maker
+qgisMinimumVersion=3.32
+qgisMaximumVersion=3.99
+description=複数の空中写真やドローン写真から、DSMとオルソ画像を作成するSfM処理プラグインです。
+about=このプラグインは、重なりのある複数の写真から撮影位置と傾きを求め、DSM（数値表層モデル）とオルソ画像を作成します。地図との位置合わせには、写真に記録された位置情報（GNSS、RTK）、または写真と地図をクリックして突き合わせする基準点（GCP）を使用します。計算には、QGISに標準で含まれる機能だけを使用するため、外部ソフトウェアやPythonライブラリを追加する必要はありません。なお、標高とジオイド高の自動取得には、国土地理院のデータを使用します。
+version=0.8.0
+author=Forestgeo.info, Naoki Muroki
+email=naoki.muroki.84@forestgeo.info
+homepage=https://forestgeo.info/
+tracker=https://forestgeo.info/
+repository=https://github.com/naokimuroki
+category=Plugins
+icon=icon.png
+tags=sfm, photogrammetry, aerial photo, orthophoto, dsm, drone, uav
+experimental=False
+deprecated=False
